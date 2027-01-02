@@ -12,6 +12,8 @@
     <PackageId>wd</PackageId>
     <PackAsTool>true</PackAsTool>
     <PublishAot>true</PublishAot>
+    <!-- AOT projects can't pack on build; CI/publish pack wd explicitly with dotnet pack. -->
+    <GeneratePackageOnBuild>false</GeneratePackageOnBuild>
     <ToolCommandName>wd</ToolCommandName>
     <ToolPackageRuntimeIdentifiers>win-x64;win-arm64;linux-x64;linux-arm64;osx-x64;osx-arm64</ToolPackageRuntimeIdentifiers>
     <IsPackable>true</IsPackable>
